@@ -1,0 +1,22 @@
+CREATE TABLE users_data (
+    id SERIAL PRIMARY KEY,
+    user_name VARCHAR(100),
+    user_email VARCHAR(100),
+    lifetime_value NUMERIC(10, 2),
+    age INT,
+    signup_date TIMESTAMP, 
+    uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE sales_data (
+    id INT PRIMARY KEY,
+    car_model VARCHAR(255),
+    car_color VARCHAR(50),
+    sale_amount DECIMAL(10, 2),
+    discount_given DECIMAL(10, 2),
+    customer_city VARCHAR(100),
+    payment_mode VARCHAR(50),
+    sales_person VARCHAR(100),
+    sale_date DATE,
+    uploaded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
